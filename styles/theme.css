@@ -1,0 +1,19 @@
+:root {
+  --bg: #ffffff;
+  --card: #ffffff;
+  --text: #0f172a; /* ink-900 */
+  --muted: #475569; /* ink-600 */
+  --border: #e2e8f0; /* ink-200 */
+  --brand: #a7c67b;  /* brand-500 */
+  --accent: #f1a65b; /* accent-500 */
+}
+
+.dark {
+  --bg: #0b1020;      /* casi negro azulado sobrio */
+  --card: #0f172a;    /* ink-900 */
+  --text: #e2e8f0;    /* ink-200 */
+  --muted: #94a3b8;   /* ink-400 */
+  --border: #1f2937;  /* ink-800 */
+  --brand: #b5d88d;   /* un toque más claro en dark */
+  --accent: #f2d7a1;
+}
